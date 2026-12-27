@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hanshuk Sathe — I build systems that don't break at 2am</title>
-<meta name="description" content="Backend / Full-Stack Engineer. PHP, Symfony, Laravel, CiviCRM, React. Memberships, payments & integrations.">
+<meta name="description" content="Hanshuk Sathe, Backend / Full-Stack Engineer based in Mumbai, India. PHP, Symfony, Laravel, CiviCRM, React. Memberships, payments, integrations, GDPR and privacy-conscious systems. Clients served across the UK, India and the Philippines.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=JetBrains+Mono:wght@400;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 *{margin:0;box-sizing:border-box}html{scroll-behavior:smooth}body{background:#07070b;color:#f4f1ea;font-family:'Space Grotesk',sans-serif;overflow-x:hidden;cursor:crosshair}
@@ -50,10 +50,10 @@ footer{padding:90px 6vw 50px;border-top:1px solid #2c2c38}
 #toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);background:#c8ff2e;color:#000;padding:13px 20px;border-radius:999px;font-weight:700;z-index:20;transition:.35s}#toast.show{transform:translate(-50%,0)}
 </style></head><body>
 <canvas id="bg"></canvas><div class="grain"></div>
-<nav><b>H/S ©2026</b><div><a href="#work">Work</a><a href="#enterprise">Enterprise</a><a href="#systems">Systems</a><a href="#play">Play</a><a href="#travel">Travel</a><a href="https://github.com/Hanshuk">GitHub ↗</a></div></nav>
+<nav><b>H/S ©2026</b><div><a href="#work">Work</a><a href="#enterprise">Enterprise</a><a href="#systems">Systems</a><a href="#privacy">Privacy</a><a href="#play">Play</a><a href="#global">Global</a><a href="https://github.com/Hanshuk">GitHub ↗</a></div></nav>
 <main>
 <header class="hero">
-<p class="kicker">Navi Mumbai → the internet · Backend / Full-Stack Engineer</p>
+<p class="kicker">Based in Mumbai, India → clients worldwide · Backend / Full-Stack Engineer</p>
 <h1>Hanshuk<br><span class="outline">Sathe</span><br><em>builds systems</em><br>that don't break<br>at 2am.</h1>
 <p class="sub">PHP systems for <b>memberships, payments &amp; integrations</b> — Symfony, Laravel, CiviCRM, React. The boringly-reliable kind. Webhooks reconciled. Renewals that renew. Members who stay members.</p>
 <div class="cta"><a class="btn solid" href="#work">See the work ↓</a><a class="btn" href="https://github.com/Hanshuk">github.com/Hanshuk ↗</a><a class="btn" href="https://www.linkedin.com/in/sathehanshuk/">LinkedIn ↗</a></div>
@@ -66,8 +66,8 @@ footer{padding:90px 6vw 50px;border-top:1px solid #2c2c38}
 <section class="reveal"><p class="kicker">Receipts, not adjectives</p><h2>Proof over <em>promises</em></h2>
 <div class="stats">
 <div class="stat"><b data-count="7">0</b><span>PRs merged into ChurchCRM</span></div>
-<div class="stat"><b data-count="38450">0</b><span>km travelled in 2026</span></div>
-<div class="stat"><b data-count="8">0</b><span>countries in one year</span></div>
+<div class="stat"><b data-count="38450">0</b><span>km of work travel in 2026</span></div>
+<div class="stat"><b data-count="9">0</b><span>countries — clients served &amp; work travel</span></div>
 <div class="stat"><b data-count="5">0</b><span>public demos shipped</span></div>
 </div></section>
 
@@ -127,18 +127,32 @@ footer{padding:90px 6vw 50px;border-top:1px solid #2c2c38}
 <p class="lead">A payment succeeding doesn't mean a membership renewed. A webhook arriving twice doesn't mean charge twice. Most production pain lives in the gap between systems — that's the gap I work in: idempotency, reconciliation, state machines, and logs that tell the truth.</p></div>
 <div class="terminal" id="term"></div></div></section>
 
+<section id="privacy" class="reveal"><p class="kicker">Privacy matters</p><h2>Member data,<br><em>handled</em> carefully</h2>
+<p class="lead">Membership, donation, exam and payment systems hold people's real lives — names, addresses, giving history, results. Privacy isn't a policy page bolted on at the end; it's how the system is built: collect what you need, protect what you hold, prove who touched it.</p>
+<div class="grid">
+<article class="card"><p class="tag">GDPR</p><h3>GDPR by design</h3><p>GDPR-related functionality in production CRM work, and export / erasure flows modelled in my membership platform demo. Data-subject requests treated as a feature with a workflow — not a panicked database dig.</p></article>
+<article class="card"><p class="tag">Secure handling</p><h3>Secure by default</h3><p>Secure data handling in live systems: secrets kept out of code and logs, sensitive values redacted from error messages, encrypted transport, and careful handling of payment and personal data at every integration boundary.</p></article>
+<article class="card"><p class="tag">Access control</p><h3>Role-based access</h3><p>Role-based access and workflow automation so staff see only what their job needs — member panels, admin interfaces and volunteer dashboards scoped by role, not by trust.</p></article>
+<article class="card"><p class="tag">Audit</p><h3>Audit trails that tell the truth</h3><p>Privacy and audit guardrails on data-validation work, reconciliation logs on payments and webhooks, and a record of who changed what — so questions get answers, not shrugs.</p></article>
+<article class="card"><p class="tag">Data minimisation</p><h3>Less data, less risk</h3><p>Offline-first validation where data shouldn't travel, no personal data in public repos or screenshots, and demo data that is clearly demo data. If it doesn't need to leave the building, it doesn't.</p></article>
+<article class="card"><p class="tag">Lifecycle</p><h3>From signup to erasure</h3><p>The full member lifecycle — joining, renewing, lapsing, leaving — designed with retention and deletion in mind, so yesterday's member doesn't become tomorrow's liability.</p></article>
+</div></section>
+
 <section id="play" class="reveal"><p class="kicker">Playable portfolio</p><h2>Bug Hunt 🐛 <em>vs</em> ✅ Fix</h2>
 <p class="lead">My GitHub profile is a playable 5×5 board — visitors move by opening issues, GitHub Actions referees. Four in a row wins. Try the mini version: you are ✅ Fix, the bug moves back.</p>
 <div class="board" id="board"></div><p id="gameMsg">Your move, Fix.</p>
 <p style="margin-top:18px"><a class="btn" href="https://github.com/Hanshuk">Play the real one on GitHub ↗</a></p></section>
 
-<section id="travel" class="reveal"><p class="kicker">2026 · ~38,450 km · 8 countries</p><h2>Based in Manila,<br><em>everywhere</em> else too</h2>
-<p class="lead">One year, separate round trips from a Manila base — plus a Mindanao road trip, Calabarzon by road, and home via Ho Chi Minh City. About 96% of a lap around the Earth.</p>
-<div class="route"><span class="stop">Mumbai</span><span class="arrow">→</span><span class="stop">Singapore</span><span class="arrow">→</span><span class="stop">Manila</span><span class="arrow">⇄</span><span class="stop">Indonesia</span><span class="arrow">⇄</span><span class="stop">Taiwan</span><span class="arrow">⇄</span><span class="stop">Seoul</span><span class="arrow">⇄</span><span class="stop">Japan</span><span class="arrow">→</span><span class="stop">Ho Chi Minh City</span><span class="arrow">→</span><span class="stop">Mumbai</span></div>
+<section id="global" class="reveal"><p class="kicker">Based in Mumbai · clients served · work travel</p><h2>Based in Mumbai,<br><em>serving</em> clients worldwide</h2>
+<p class="lead">Home base is <b>Mumbai, India</b> — the work travels. Client systems delivered for organisations in the <b>UK, India and the Philippines</b>, and 2026 work travel of roughly <b>38,450 km</b> (about 96% of a lap around the Earth) took me on the ground across Asia, including a work base in Manila from May to July 2026 and separate round trips from there.</p>
+<p class="lead" style="margin-top:18px"><b>Clients served &amp; work-travel countries:</b></p>
+<div class="pills"><span class="pill">🇬🇧 United Kingdom — clients</span><span class="pill">🇮🇳 India — home &amp; clients</span><span class="pill">🇵🇭 Philippines — clients &amp; work base</span><span class="pill">🇸🇬 Singapore</span><span class="pill">🇮🇩 Indonesia</span><span class="pill">🇹🇼 Taiwan</span><span class="pill">🇰🇷 South Korea</span><span class="pill">🇯🇵 Japan</span><span class="pill">🇻🇳 Vietnam</span></div>
+<p class="lead" style="margin-top:34px"><b>2026 work-travel route:</b> Mumbai → Singapore → Manila (work base, May–July), with separate Manila round trips to Indonesia, Taiwan, Seoul and Japan, then home via Ho Chi Minh City to Mumbai.</p>
+<div class="route"><span class="stop">Mumbai · home</span><span class="arrow">→</span><span class="stop">Singapore</span><span class="arrow">→</span><span class="stop">Manila · work base</span><span class="arrow">⇄</span><span class="stop">Indonesia</span><span class="arrow">⇄</span><span class="stop">Taiwan</span><span class="arrow">⇄</span><span class="stop">Seoul</span><span class="arrow">⇄</span><span class="stop">Japan</span><span class="arrow">→</span><span class="stop">Ho Chi Minh City</span><span class="arrow">→</span><span class="stop">Mumbai · home</span></div>
 </section>
 
 <footer><p class="kicker">Next</p><p class="big">Let's build<br><a href="https://www.linkedin.com/in/sathehanshuk/">something reliable ↗</a></p>
-<p class="small">Hanshuk Sathe · Navi Mumbai, India · ORCID 0009-0006-3564-1192<br>First version of this site: July 2020. This one has a 3D torus knot. Growth.</p></footer>
+<p class="small">Hanshuk Sathe · Based in Mumbai, India · ORCID 0009-0006-3564-1192<br>First version of this site: July 2020. This one has a 3D torus knot. Growth.</p></footer>
 </main><div id="toast">🐛 Bug placed. Bold.</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
